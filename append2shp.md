@@ -4,6 +4,8 @@ The `append2shp` command reads an ESRI Shapefile, appends a UBID field to each r
 
 **Note:** The coordinate system for UBID is that of OLC, viz., WGS-84 (see [epsg:4326](http://www.spatialreference.org/ref/epsg/4326/) for details).
 
+**Note:** Currently, only the `POLYGON` shape type is supported.
+
 # Example usage
 
 In this section, all examples are given in [Bash](https://www.gnu.org/software/bash/) syntax.
