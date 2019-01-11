@@ -60,6 +60,6 @@ buildingid append2shp --codec=2 /path/to/in/file /path/to/out/file
 
 * `--reader-projection` The name of the projection for the points in the input ESRI Shapefile (default: `epsg:4326`, viz., WGS-84)
 
-* `--reader-projection-preserve-units/--no-reader-projection-preserve-units` If set, then the units of the projection are not forced to be meters (default: `--reader-projection-preserve-units` is set)
+* `--reader-projection-preserve-units/--no-reader-projection-preserve-units` If set, then the units of the projection are not forced to be meters (default: `--reader-projection-preserve-units` is set; see https://jswhit.github.io/pyproj/pyproj.Proj-class.html for details)
 
 * `--writer-fieldname` The field (of the output file) for the UBID (default: `UBID`)
