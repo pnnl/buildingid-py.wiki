@@ -58,6 +58,10 @@ buildingid append2csv --codec=2 < in.csv > out.csv
 
 # Options
 
+```bash
+buildingid append2csv [OPTIONS]
+```
+
 * `--code-length` The OLC length (default: `11`)
 
 * `--codec` The UBID codec; either: `1`, `2` or `3` (default: `3`)
