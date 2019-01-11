@@ -30,4 +30,4 @@ buildingid shp2csv --reader-projection="esri:102643" --reader-projection-preserv
 
 The above command reads the `Basemap2_201901091618587491/BuildingFootprint` ESRI Shapefile as input, viz., `BuildingFootprint.dbf`, `BuildingFootprint.shp`, etc., and then writes the `BuildingFootprint.out.csv` and `BuildingFootprint.err.csv` CSV files as output.
 
-For more information, see the wiki pages for the [shp2csv](https://github.com/pnnl/buildingid/wiki/shp2csv) and [append2csv](https://github.com/pnnl/buildingid/wiki/append2csv) commands.
+For more information, see the wiki pages for the [`shp2csv`](https://github.com/pnnl/buildingid/wiki/shp2csv) and [`append2csv`](https://github.com/pnnl/buildingid/wiki/append2csv) commands.
