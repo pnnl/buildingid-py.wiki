@@ -54,6 +54,10 @@ buildingid append2shp --codec=2 /path/to/in/file /path/to/out/file
 
 # Options
 
+```bash
+buildingid append2shp [OPTIONS] SRC DST
+```
+
 * `--code-length` The OLC length (default: `11`)
 
 * `--codec` The UBID codec; either: `1`, `2` or `3` (default: `3`)
