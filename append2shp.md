@@ -22,7 +22,7 @@ The coordinate system for the input ESRI Shapefile is WGS-84 (see [epsg:4326](ht
 
 The coordinate system for the output ESRI Shapefile is that of the input ESRI Shapefile.
 
-The output file `/path/to/out` retains all of the fields of the input file `/path/to/in` and also has a new field for the UBID, using the version 3 codec and OLC length 11, called "UBID".
+The output file `/path/to/out/file` retains all of the fields of the input file `/path/to/in/file` and also has a new field for the UBID, using the version 3 codec and OLC length 11, called "UBID".
 
 ## Customize the names of the output field
 
