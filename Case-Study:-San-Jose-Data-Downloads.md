@@ -18,7 +18,7 @@ buildingid append2shp --reader-projection="esri:102643" --reader-projection-pres
 
 The above command reads the `Basemap2_201901091618587491/BuildingFootprint` ESRI Shapefile as input, viz., `BuildingFootprint.dbf`, `BuildingFootprint.shp`, etc., and then writes the `BuildingFootprintWithUBID` ESRI Shapefile as output, viz., `BuildingFootprintWithUBID.dbf`, `BuildingFootprintWithUBID.shp`, etc.
 
-For more information, see the wiki page for the [append2shp](https://github.com/pnnl/buildingid/wiki/append2shp) command.
+For more information, see the wiki page for the [`append2shp`](https://github.com/pnnl/buildingid/wiki/append2shp) command.
 
 ### Using the `shp2csv` and `append2csv` commands
 
