@@ -6,6 +6,8 @@ The `shp2csv` command reads an ESRI Shapefile and writes a new CSV file to the s
 
 **Note:** Currently, only the `POLYGON` shape type is supported.
 
+**Note:** Data conversion causes the "OBJECTID" field to be rewritten (see https://support.esri.com/en/technical-article/000010834 for details).
+
 The `shp2csv` command is designed to be used in conjunction with the `append2csv` command, e.g., using Unix pipes:
 ```bash
 buildingid shp2csv /path/to/in/file | buildingid append2csv > out.csv
