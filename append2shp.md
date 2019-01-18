@@ -6,6 +6,8 @@ The `append2shp` command reads an ESRI Shapefile, appends a UBID field to each r
 
 **Note:** Currently, only the `POLYGON` shape type is supported.
 
+**Note:** Data conversion causes the "OBJECTID" field to be rewritten (see https://support.esri.com/en/technical-article/000010834 for details).
+
 # Example usage
 
 In this section, all examples are given in [Bash](https://www.gnu.org/software/bash/) syntax.
